@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "architect": {
+      "command": "npx",
+      "args": ["-y", "@girardelli/architect-mcp@^10.0.0"]
+    }
+  }
+}

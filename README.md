@@ -22,6 +22,18 @@ Point it at any codebase. It builds the dependency graph, scores your architectu
 
 ---
 
+## Use it inside Claude Code
+
+Install the plugin (MCP server + two skills: architecture review and a quality gate for AI-written changes):
+
+```bash
+/plugin install architect --marketplace camilooscargbaptista/architect
+```
+
+Then ask Claude things like *"review the architecture of this repo"* or *"did this branch make the architecture worse?"*. The plugin runs the Architect MCP server through `npx`, so Node.js 18+ is required.
+
+---
+
 ## Quick Start
 
 ```bash

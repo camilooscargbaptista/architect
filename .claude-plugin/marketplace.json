@@ -1,0 +1,17 @@
+{
+  "name": "architect-genesis",
+  "description": "Architect by Arko Labs: architecture scoring, anti-pattern detection and quality gates for AI-written code.",
+  "owner": {
+    "name": "Camilo Girardelli · Arko Labs",
+    "url": "https://www.arkolabs.ia.br"
+  },
+  "plugins": [
+    {
+      "name": "architect",
+      "source": "./plugin",
+      "description": "Architecture score 0–100, anti-patterns, governance rules and refactoring plans from the AST, plus a quality-gate skill for AI-written changes.",
+      "category": "code-quality",
+      "tags": ["architecture", "code-quality", "mcp", "refactoring"]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "architect",
+  "displayName": "Architect",
+  "version": "10.0.0",
+  "description": "Architecture score 0–100, anti-pattern detection, governance rules and refactoring plans for 7 languages, computed from the AST (tree-sitter).",
+  "author": {
+    "name": "Camilo Girardelli · Arko Labs",
+    "url": "https://www.arkolabs.ia.br"
+  },
+  "homepage": "https://github.com/camilooscargbaptista/architect",
+  "repository": "https://github.com/camilooscargbaptista/architect",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "code-quality",
+    "static-analysis",
+    "tree-sitter",
+    "refactoring",
+    "governance"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/camilooscargbaptista/architect#readme",
+  "supportUrl": "https://github.com/camilooscargbaptista/architect/issues",
+  "network": {
+    "hosts": [
+      "registry.npmjs.org"
+    ]
+  }
+}

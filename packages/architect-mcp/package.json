@@ -13,10 +13,26 @@
     "start": "node dist/src/server.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.0"
+    "@girardelli/architect-core": "^10.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0 || ^4.0.0"
   },
-  "peerDependencies": {
-    "@girardelli/architect-core": ">=8.0.0"
+  "keywords": [
+    "mcp",
+    "architecture",
+    "code-analysis",
+    "llm-tools"
+  ],
+  "files": [
+    "dist/src"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/camilooscargbaptista/architect.git",
+    "directory": "packages/architect-mcp"
   },
-  "keywords": ["mcp", "architecture", "code-analysis", "llm-tools"]
+  "engines": {
+    "node": ">=18"
+  }
 }

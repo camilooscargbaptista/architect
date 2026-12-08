@@ -3,6 +3,7 @@
   "references": [
     { "path": "./packages/architect-core" },
     { "path": "./packages/architect-agents" },
-    { "path": "./packages/architect" }
+    { "path": "./packages/architect" },
+    { "path": "./packages/architect-mcp" }
   ]
 }

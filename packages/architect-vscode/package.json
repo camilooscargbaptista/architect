@@ -3,6 +3,7 @@
   "displayName": "Architect Intelligence",
   "description": "Enterprise architecture analysis — inline scores, hub detection, forecast overlays, and AI-powered refactoring",
   "version": "9.0.0",
+  "private": true,
   "publisher": "camilooscargbaptista",
   "repository": {
     "type": "git",
