@@ -49,3 +49,4 @@ docs/
 
 # Knowledge Base (local SQLite)
 .architect/
+architect-report-*.json
